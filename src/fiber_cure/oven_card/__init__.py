@@ -1,0 +1,1 @@
+"""Oven card domain."""

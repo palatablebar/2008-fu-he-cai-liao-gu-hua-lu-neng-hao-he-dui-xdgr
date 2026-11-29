@@ -1,0 +1,1 @@
+"""Energy ridge domain."""
