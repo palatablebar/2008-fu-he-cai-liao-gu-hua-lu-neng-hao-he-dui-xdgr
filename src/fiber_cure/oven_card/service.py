@@ -70,8 +70,11 @@ def decode(source):
     revision = source['revision']
     if type(revision) is not int or revision < 1:
         raise ValueError('修订号必须为正整数')
+    probe = source.get('probe')
+    if probe is not None:
+        probe = required_text(source, 'probe')
     return Record(required_text(source, 'ticket'), required_text(source, 'group'), zone,
-                  observed, received, readings, actual, verified, revision)
+                  observed, received, readings, actual, verified, revision, probe)
 
 
 def snapshot(rows, cutoff):

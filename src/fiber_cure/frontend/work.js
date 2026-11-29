@@ -66,7 +66,7 @@ function tickets() {
     button.dataset.ticket = row.ticket;
     button.setAttribute('aria-current', String(selected === row.ticket));
     button.append(element('b', row.ticket), element('strong', row.status),
-      element('small', `${row.zone} · ${row.reason} · ${display(row.prediction)} ${current.plan.unit}`));
+      element('small', `${row.zone} · ${row.probe || '无探头标记'} · ${row.reason} · ${display(row.prediction)} ${current.plan.unit}`));
     button.addEventListener('click', () => readTicket(row, button));
     item.append(button);
     root.append(item);
@@ -85,7 +85,11 @@ async function readTicket(row, button) {
     const table = element('dl');
     for (const [name, measurement] of Object.entries(record.measurements)) table.append(element('dt', name), element('dd', display(measurement)));
     place.replaceChildren(element('h3', record.id), element('p', `${row.reason} · 安排 ${row.units}`), table,
-      element('p', `修订 ${record.revision} · ${record.group}`));
+      element('p', `修订 ${record.revision} · ${record.group} · 探头 ${record.probe || '无标记'}`));
+    if (record.hold) place.append(element('p', `校温挂起：${record.hold}`));
+    if (record.calibration) {
+      place.append(element('p', `校温依据（同探头同温区共用）：偏差 ${display(record.calibration.bias)}℃ ± ${display(record.calibration.half_width)}，基于 ${record.calibration.pairs} 对配对读数`));
+    }
     if (record.sensitivity?.length) {
       const hot = record.sensitivity[0];
       place.append(element('p', `最敏感读数 · ${hot.feature} · 变动 ${display(hot.spread)} ${current.plan.unit}`));
@@ -109,7 +113,8 @@ async function preview(useDefaults = false) {
     byId('capacity').value = plan.capacity;
     byId('limit').value = plan.limit;
     byId('head').textContent = new Date(plan.cutoff).toLocaleString('zh-CN', { timeZone: 'Asia/Shanghai', hour12:false });
-    byId('summary').textContent = `已安排 ${plan.resource_use} / ${plan.capacity} · ${plan.quarantined} 条证据已隔离`;
+    byId('summary').textContent = `已安排 ${plan.resource_use} / ${plan.capacity} · ${plan.quarantined} 条证据已隔离 · ${plan.calibration_held} 炉次校温挂起`;
+    calibrationCard(snapshot);
     const quality = plan.audit.detection ? ['异常命中率', plan.audit.detection.precision] : ['留出误差', plan.audit.loss];
     metrics(byId('audit'), [['训练', plan.audit.training], ['验证', plan.audit.audit], quality]);
     byId('status').textContent = active ? `当前已签发 ${active.slice(0, 10)}` : '尚无签发记录';
@@ -149,6 +154,26 @@ byId('issue').addEventListener('submit', async (event) => {
     }
   }
 });
+function calibrationCard(snapshot) {
+  const root = byId('calibration');
+  root.replaceChildren();
+  const biases = snapshot.plan.calibration || [];
+  if (!biases.length) {
+    root.append(element('p', '本班无换探头校温记录，全部炉次沿用原温度口径。', 'secondary'));
+    return;
+  }
+  for (const bias of biases) {
+    const line = element('div', undefined, bias.trusted ? 'bias trusted' : 'bias untrusted');
+    const state = bias.trusted
+      ? `可信依据 ${bias.bias >= 0 ? '+' : ''}${display(bias.bias)}±${display(bias.half_width)}℃ / ${bias.pairs} 对`
+      : `不可信 · ${bias.reason} / ${bias.pairs} 对`;
+    line.append(element('dt', `${bias.probe} · ${bias.zone}`), element('dd', state));
+    root.append(line);
+  }
+  if (snapshot.plan.late_calibrations) {
+    root.append(element('p', `${snapshot.plan.late_calibrations} 条校温记录晚于交班截点，未纳入依据。`, 'secondary'));
+  }
+}
 function regionGraphic(rows) {
   const scored = rows.filter((row) => row.status !== '复核');
   if (!scored.length) return element('small', '等待能耗读数');

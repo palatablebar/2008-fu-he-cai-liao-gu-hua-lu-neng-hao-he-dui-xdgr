@@ -15,6 +15,7 @@ class Split:
     audit: tuple
     pending: tuple
     purged: tuple
+    held: tuple = ()
 
 
 def split_samples(rows, cutoff):

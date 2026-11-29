@@ -39,8 +39,12 @@ def export_plan(plan):
 
     buffer = StringIO()
     stream = csv.writer(buffer, lineterminator='\r\n')
-    stream.writerow(('单号', '区域', '组合', '状态', '模型预估', '需求', '安排', '处理依据'))
+    stream.writerow(('单号', '区域', '组合', '状态', '模型预估', '需求', '安排', '处理依据', '探头', '校温依据'))
     for row in plan['rows']:
-        stream.writerow(tuple(value(row[key]) for key in
-                              ('ticket', 'zone', 'group', 'status', 'prediction', 'requested', 'units', 'reason')))
+        basis = row.get('calibration')
+        basis_text = '' if not basis else f"{basis['bias']:+.3f}±{basis['half_width']:.3f}℃/{basis['pairs']}对"
+        stream.writerow(tuple(value(cell) for cell in
+                              (row['ticket'], row['zone'], row['group'], row['status'],
+                               row.get('prediction'), row['requested'], row['units'], row['reason'],
+                               row.get('probe') or '', basis_text)))
     return buffer.getvalue()

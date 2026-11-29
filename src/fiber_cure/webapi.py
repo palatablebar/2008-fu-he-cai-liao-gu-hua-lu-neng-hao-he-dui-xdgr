@@ -67,6 +67,15 @@ def audit():
     return work().audit
 
 
+@app.get('/api/calibration')
+def calibration():
+    bench = work()
+    return {'cutoff': bench.cutoff.isoformat(), 'biases': bench.calibration.profile(),
+            'held': bench.data_profile()['calibration_held'],
+            'late': bench.data_profile()['late_calibrations'],
+            'rules': SPEC['calibration']}
+
+
 @app.get('/api/tickets/{ticket}')
 def incident(ticket: str):
     try:

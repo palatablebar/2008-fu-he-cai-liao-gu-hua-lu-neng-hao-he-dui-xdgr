@@ -25,8 +25,11 @@ def test_novelty_is_held(bench):
 
 def test_reordered_input_keeps_plan(bench):
     plan, _ = bench.preview()
-    reverse = assemble(reversed(bench.split.pending), bench.model, plan['capacity'], plan['limit'], bench.slack)
-    assert reverse == plan['rows']
+    flip_holds = bench._flip_holds(plan['limit'], bench.slack)
+    reverse = assemble(tuple(reversed(bench.split.pending)), bench.model, plan['capacity'], plan['limit'],
+                       bench.slack, calibration_book=bench.calibration, flip_holds=flip_holds)
+    assert reverse == plan['rows'][:len(reverse)]
+    assert {row['ticket'] for row in plan['rows'][len(reverse):]} == {row.ticket for row in bench.split.held}
 
 
 def test_negative_capacity_is_rejected(bench):
@@ -36,5 +39,6 @@ def test_negative_capacity_is_rejected(bench):
 
 def test_pending_items_are_exhaustively_partitioned(bench):
     plan, fingerprint = bench.preview()
-    assert {row['ticket'] for row in plan['rows']} == {row.ticket for row in bench.split.pending}
+    expected = {row.ticket for row in bench.split.pending} | {row.ticket for row in bench.split.held}
+    assert {row['ticket'] for row in plan['rows']} == expected
     assert len(fingerprint) == 64

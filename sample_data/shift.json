@@ -15,7 +15,8 @@
       ],
       "actual": 113.7153,
       "verified": "2026-10-08T22:20:00+08:00",
-      "revision": 1
+      "revision": 1,
+      "probe": "TP-A"
     },
     {
       "ticket": "2008-002",
@@ -31,7 +32,8 @@
       ],
       "actual": 257.4095,
       "verified": "2026-10-08T00:20:00+08:00",
-      "revision": 1
+      "revision": 1,
+      "probe": "TP-A"
     },
     {
       "ticket": "2008-003",
@@ -47,7 +49,8 @@
       ],
       "actual": 172.5688,
       "verified": "2026-10-08T00:20:00+08:00",
-      "revision": 1
+      "revision": 1,
+      "probe": "TP-A"
     },
     {
       "ticket": "2008-004",
@@ -63,7 +66,8 @@
       ],
       "actual": 100.9451,
       "verified": "2026-10-08T00:20:00+08:00",
-      "revision": 1
+      "revision": 1,
+      "probe": "TP-A"
     },
     {
       "ticket": "2008-005",
@@ -79,7 +83,8 @@
       ],
       "actual": 206.1008,
       "verified": "2026-10-09T00:20:00+08:00",
-      "revision": 1
+      "revision": 1,
+      "probe": "TP-A"
     },
     {
       "ticket": "2008-006",
@@ -95,7 +100,8 @@
       ],
       "actual": 75.1778,
       "verified": "2026-10-09T00:20:00+08:00",
-      "revision": 1
+      "revision": 1,
+      "probe": "TP-A"
     },
     {
       "ticket": "2008-007",
@@ -111,7 +117,8 @@
       ],
       "actual": 88.2662,
       "verified": "2026-10-09T00:20:00+08:00",
-      "revision": 1
+      "revision": 1,
+      "probe": "TP-A"
     },
     {
       "ticket": "2008-008",
@@ -127,7 +134,8 @@
       ],
       "actual": 144.3099,
       "verified": "2026-10-09T00:20:00+08:00",
-      "revision": 1
+      "revision": 1,
+      "probe": "TP-A"
     },
     {
       "ticket": "2008-009",
@@ -143,7 +151,8 @@
       ],
       "actual": 294.4395,
       "verified": "2026-10-10T00:20:00+08:00",
-      "revision": 1
+      "revision": 1,
+      "probe": "TP-A"
     },
     {
       "ticket": "2008-010",
@@ -159,7 +168,8 @@
       ],
       "actual": 233.3977,
       "verified": "2026-10-10T00:20:00+08:00",
-      "revision": 1
+      "revision": 1,
+      "probe": "TP-A"
     },
     {
       "ticket": "2008-011",
@@ -175,7 +185,8 @@
       ],
       "actual": 132.9216,
       "verified": "2026-10-10T00:20:00+08:00",
-      "revision": 1
+      "revision": 1,
+      "probe": "TP-A"
     },
     {
       "ticket": "2008-012",
@@ -191,7 +202,8 @@
       ],
       "actual": 188.7272,
       "verified": "2026-10-10T00:20:00+08:00",
-      "revision": 1
+      "revision": 1,
+      "probe": "TP-A"
     },
     {
       "ticket": "2008-013",
@@ -207,7 +219,8 @@
       ],
       "actual": 121.7938,
       "verified": "2026-10-11T00:20:00+08:00",
-      "revision": 1
+      "revision": 1,
+      "probe": "TP-A"
     },
     {
       "ticket": "2008-014",
@@ -223,7 +236,8 @@
       ],
       "actual": 125.1426,
       "verified": "2026-10-11T00:20:00+08:00",
-      "revision": 1
+      "revision": 1,
+      "probe": "TP-A"
     },
     {
       "ticket": "2008-015",
@@ -239,7 +253,8 @@
       ],
       "actual": 181.5761,
       "verified": "2026-10-11T00:20:00+08:00",
-      "revision": 1
+      "revision": 1,
+      "probe": "TP-A"
     },
     {
       "ticket": "2008-016",
@@ -255,7 +270,8 @@
       ],
       "actual": 168.1623,
       "verified": "2026-10-11T00:20:00+08:00",
-      "revision": 1
+      "revision": 1,
+      "probe": "TP-A"
     },
     {
       "ticket": "2008-017",
@@ -271,7 +287,8 @@
       ],
       "actual": 240.1058,
       "verified": "2026-10-12T00:20:00+08:00",
-      "revision": 1
+      "revision": 1,
+      "probe": "TP-A"
     },
     {
       "ticket": "2008-018",
@@ -287,7 +304,8 @@
       ],
       "actual": 65.8362,
       "verified": "2026-10-12T00:20:00+08:00",
-      "revision": 1
+      "revision": 1,
+      "probe": "TP-A"
     },
     {
       "ticket": "2008-019",
@@ -303,7 +321,8 @@
       ],
       "actual": 235.8778,
       "verified": "2026-10-12T00:20:00+08:00",
-      "revision": 1
+      "revision": 1,
+      "probe": "TP-A"
     },
     {
       "ticket": "2008-020",
@@ -319,7 +338,8 @@
       ],
       "actual": 95.633,
       "verified": "2026-10-12T00:20:00+08:00",
-      "revision": 1
+      "revision": 1,
+      "probe": "TP-A"
     },
     {
       "ticket": "2008-021",
@@ -335,7 +355,8 @@
       ],
       "actual": 340.5262,
       "verified": "2026-10-13T00:20:00+08:00",
-      "revision": 1
+      "revision": 1,
+      "probe": "TP-A"
     },
     {
       "ticket": "2008-022",
@@ -351,7 +372,8 @@
       ],
       "actual": 254.0684,
       "verified": "2026-10-13T00:20:00+08:00",
-      "revision": 1
+      "revision": 1,
+      "probe": "TP-A"
     },
     {
       "ticket": "2008-023",
@@ -367,7 +389,8 @@
       ],
       "actual": 233.887,
       "verified": "2026-10-13T00:20:00+08:00",
-      "revision": 1
+      "revision": 1,
+      "probe": "TP-A"
     },
     {
       "ticket": "2008-024",
@@ -383,7 +406,8 @@
       ],
       "actual": 253.5621,
       "verified": "2026-10-13T00:20:00+08:00",
-      "revision": 1
+      "revision": 1,
+      "probe": "TP-A"
     },
     {
       "ticket": "2008-025",
@@ -399,7 +423,8 @@
       ],
       "actual": 115.7129,
       "verified": "2026-10-14T00:20:00+08:00",
-      "revision": 1
+      "revision": 1,
+      "probe": "TP-A"
     },
     {
       "ticket": "2008-026",
@@ -415,7 +440,8 @@
       ],
       "actual": 99.2293,
       "verified": "2026-10-14T00:20:00+08:00",
-      "revision": 1
+      "revision": 1,
+      "probe": "TP-A"
     },
     {
       "ticket": "2008-027",
@@ -431,7 +457,8 @@
       ],
       "actual": 173.1563,
       "verified": "2026-10-14T00:20:00+08:00",
-      "revision": 1
+      "revision": 1,
+      "probe": "TP-A"
     },
     {
       "ticket": "2008-028",
@@ -447,7 +474,8 @@
       ],
       "actual": 126.2771,
       "verified": "2026-10-14T00:20:00+08:00",
-      "revision": 1
+      "revision": 1,
+      "probe": "TP-A"
     },
     {
       "ticket": "2008-029",
@@ -463,7 +491,8 @@
       ],
       "actual": 124.5975,
       "verified": "2026-10-15T00:20:00+08:00",
-      "revision": 1
+      "revision": 1,
+      "probe": "TP-A"
     },
     {
       "ticket": "2008-030",
@@ -479,7 +508,8 @@
       ],
       "actual": 227.054,
       "verified": "2026-10-15T00:20:00+08:00",
-      "revision": 1
+      "revision": 1,
+      "probe": "TP-A"
     },
     {
       "ticket": "2008-031",
@@ -495,7 +525,8 @@
       ],
       "actual": 93.9005,
       "verified": "2026-10-15T00:20:00+08:00",
-      "revision": 1
+      "revision": 1,
+      "probe": "TP-A"
     },
     {
       "ticket": "2008-032",
@@ -511,7 +542,8 @@
       ],
       "actual": 169.6112,
       "verified": "2026-10-15T22:20:00+08:00",
-      "revision": 1
+      "revision": 1,
+      "probe": "TP-A"
     },
     {
       "ticket": "2008-033",
@@ -527,7 +559,8 @@
       ],
       "actual": 199.9206,
       "verified": "2026-10-16T00:20:00+08:00",
-      "revision": 1
+      "revision": 1,
+      "probe": "TP-A"
     },
     {
       "ticket": "2008-034",
@@ -543,7 +576,8 @@
       ],
       "actual": 158.6404,
       "verified": "2026-10-16T00:20:00+08:00",
-      "revision": 1
+      "revision": 1,
+      "probe": "TP-A"
     },
     {
       "ticket": "2008-035",
@@ -559,7 +593,8 @@
       ],
       "actual": 82.0176,
       "verified": "2026-10-16T00:20:00+08:00",
-      "revision": 1
+      "revision": 1,
+      "probe": "TP-A"
     },
     {
       "ticket": "2008-036",
@@ -575,7 +610,8 @@
       ],
       "actual": 171.1704,
       "verified": "2026-10-16T00:20:00+08:00",
-      "revision": 1
+      "revision": 1,
+      "probe": "TP-A"
     },
     {
       "ticket": "2008-037",
@@ -591,7 +627,8 @@
       ],
       "actual": 88.6137,
       "verified": "2026-10-17T00:20:00+08:00",
-      "revision": 1
+      "revision": 1,
+      "probe": "TP-A"
     },
     {
       "ticket": "2008-038",
@@ -607,7 +644,8 @@
       ],
       "actual": 159.4894,
       "verified": "2026-10-17T00:20:00+08:00",
-      "revision": 1
+      "revision": 1,
+      "probe": "TP-A"
     },
     {
       "ticket": "2008-039",
@@ -623,7 +661,8 @@
       ],
       "actual": 221.7679,
       "verified": "2026-10-17T00:20:00+08:00",
-      "revision": 1
+      "revision": 1,
+      "probe": "TP-A"
     },
     {
       "ticket": "2008-040",
@@ -639,7 +678,8 @@
       ],
       "actual": 100.4256,
       "verified": "2026-10-17T00:20:00+08:00",
-      "revision": 1
+      "revision": 1,
+      "probe": "TP-A"
     },
     {
       "ticket": "2008-041",
@@ -655,7 +695,8 @@
       ],
       "actual": 201.6847,
       "verified": "2026-10-18T00:20:00+08:00",
-      "revision": 1
+      "revision": 1,
+      "probe": "TP-A"
     },
     {
       "ticket": "2008-042",
@@ -671,7 +712,8 @@
       ],
       "actual": 82.9947,
       "verified": "2026-10-18T00:20:00+08:00",
-      "revision": 1
+      "revision": 1,
+      "probe": "TP-A"
     },
     {
       "ticket": "2008-043",
@@ -687,7 +729,8 @@
       ],
       "actual": 125.3611,
       "verified": "2026-10-18T00:20:00+08:00",
-      "revision": 1
+      "revision": 1,
+      "probe": "TP-A"
     },
     {
       "ticket": "2008-044",
@@ -703,7 +746,8 @@
       ],
       "actual": 179.6347,
       "verified": "2026-10-18T00:20:00+08:00",
-      "revision": 1
+      "revision": 1,
+      "probe": "TP-A"
     },
     {
       "ticket": "2008-045",
@@ -719,7 +763,8 @@
       ],
       "actual": 140.3941,
       "verified": "2026-10-19T00:20:00+08:00",
-      "revision": 1
+      "revision": 1,
+      "probe": "TP-A"
     },
     {
       "ticket": "2008-046",
@@ -735,7 +780,8 @@
       ],
       "actual": 262.6793,
       "verified": "2026-10-19T00:20:00+08:00",
-      "revision": 1
+      "revision": 1,
+      "probe": "TP-A"
     },
     {
       "ticket": "2008-047",
@@ -751,7 +797,8 @@
       ],
       "actual": 90.2195,
       "verified": "2026-10-19T00:20:00+08:00",
-      "revision": 1
+      "revision": 1,
+      "probe": "TP-A"
     },
     {
       "ticket": "2008-048",
@@ -767,7 +814,8 @@
       ],
       "actual": 170.1498,
       "verified": "2026-10-19T00:20:00+08:00",
-      "revision": 1
+      "revision": 1,
+      "probe": "TP-A"
     },
     {
       "ticket": "2008-049",
@@ -783,7 +831,8 @@
       ],
       "actual": 135.8777,
       "verified": "2026-10-20T00:20:00+08:00",
-      "revision": 1
+      "revision": 1,
+      "probe": "TP-A"
     },
     {
       "ticket": "2008-050",
@@ -799,7 +848,8 @@
       ],
       "actual": 296.147,
       "verified": "2026-10-20T00:20:00+08:00",
-      "revision": 1
+      "revision": 1,
+      "probe": "TP-A"
     },
     {
       "ticket": "2008-051",
@@ -815,7 +865,8 @@
       ],
       "actual": 77.9172,
       "verified": "2026-10-20T00:20:00+08:00",
-      "revision": 1
+      "revision": 1,
+      "probe": "TP-A"
     },
     {
       "ticket": "2008-052",
@@ -831,7 +882,8 @@
       ],
       "actual": 167.3187,
       "verified": "2026-10-20T00:20:00+08:00",
-      "revision": 1
+      "revision": 1,
+      "probe": "TP-A"
     },
     {
       "ticket": "2008-053",
@@ -847,7 +899,8 @@
       ],
       "actual": 124.1317,
       "verified": "2026-10-21T00:20:00+08:00",
-      "revision": 1
+      "revision": 1,
+      "probe": "TP-A"
     },
     {
       "ticket": "2008-054",
@@ -863,7 +916,8 @@
       ],
       "actual": 73.032,
       "verified": "2026-10-21T00:20:00+08:00",
-      "revision": 1
+      "revision": 1,
+      "probe": "TP-A"
     },
     {
       "ticket": "2008-055",
@@ -879,7 +933,8 @@
       ],
       "actual": 284.4642,
       "verified": "2026-10-21T00:20:00+08:00",
-      "revision": 1
+      "revision": 1,
+      "probe": "TP-A"
     },
     {
       "ticket": "2008-056",
@@ -895,7 +950,8 @@
       ],
       "actual": 239.7145,
       "verified": "2026-10-21T00:20:00+08:00",
-      "revision": 1
+      "revision": 1,
+      "probe": "TP-A"
     },
     {
       "ticket": "2008-057",
@@ -911,7 +967,8 @@
       ],
       "actual": 194.541,
       "verified": "2026-10-22T00:20:00+08:00",
-      "revision": 1
+      "revision": 1,
+      "probe": "TP-A"
     },
     {
       "ticket": "2008-058",
@@ -927,7 +984,8 @@
       ],
       "actual": 104.8855,
       "verified": "2026-10-22T00:20:00+08:00",
-      "revision": 1
+      "revision": 1,
+      "probe": "TP-A"
     },
     {
       "ticket": "2008-059",
@@ -943,7 +1001,8 @@
       ],
       "actual": 243.3161,
       "verified": "2026-10-22T00:20:00+08:00",
-      "revision": 1
+      "revision": 1,
+      "probe": "TP-A"
     },
     {
       "ticket": "2008-060",
@@ -959,7 +1018,8 @@
       ],
       "actual": 105.9978,
       "verified": "2026-10-22T00:20:00+08:00",
-      "revision": 1
+      "revision": 1,
+      "probe": "TP-A"
     },
     {
       "ticket": "2008-061",
@@ -975,7 +1035,8 @@
       ],
       "actual": 159.8244,
       "verified": "2026-10-23T00:20:00+08:00",
-      "revision": 1
+      "revision": 1,
+      "probe": "TP-A"
     },
     {
       "ticket": "2008-062",
@@ -991,7 +1052,8 @@
       ],
       "actual": 332.0416,
       "verified": "2026-10-23T00:20:00+08:00",
-      "revision": 1
+      "revision": 1,
+      "probe": "TP-A"
     },
     {
       "ticket": "2008-063",
@@ -1007,7 +1069,8 @@
       ],
       "actual": 231.4338,
       "verified": "2026-10-23T22:20:00+08:00",
-      "revision": 1
+      "revision": 1,
+      "probe": "TP-A"
     },
     {
       "ticket": "2008-064",
@@ -1023,7 +1086,8 @@
       ],
       "actual": 88.3484,
       "verified": "2026-10-23T00:20:00+08:00",
-      "revision": 1
+      "revision": 1,
+      "probe": "TP-A"
     },
     {
       "ticket": "2008-065",
@@ -1039,7 +1103,8 @@
       ],
       "actual": 70.3298,
       "verified": "2026-10-24T00:20:00+08:00",
-      "revision": 1
+      "revision": 1,
+      "probe": "TP-A"
     },
     {
       "ticket": "2008-066",
@@ -1055,7 +1120,8 @@
       ],
       "actual": 165.3088,
       "verified": "2026-10-24T00:20:00+08:00",
-      "revision": 1
+      "revision": 1,
+      "probe": "TP-A"
     },
     {
       "ticket": "2008-067",
@@ -1071,7 +1137,8 @@
       ],
       "actual": 306.3966,
       "verified": "2026-10-24T00:20:00+08:00",
-      "revision": 1
+      "revision": 1,
+      "probe": "TP-A"
     },
     {
       "ticket": "2008-068",
@@ -1087,7 +1154,8 @@
       ],
       "actual": 182.742,
       "verified": "2026-10-24T00:20:00+08:00",
-      "revision": 1
+      "revision": 1,
+      "probe": "TP-A"
     },
     {
       "ticket": "2008-069",
@@ -1103,7 +1171,8 @@
       ],
       "actual": 194.098,
       "verified": "2026-10-25T00:20:00+08:00",
-      "revision": 1
+      "revision": 1,
+      "probe": "TP-A"
     },
     {
       "ticket": "2008-070",
@@ -1119,7 +1188,8 @@
       ],
       "actual": 119.9692,
       "verified": "2026-10-25T00:20:00+08:00",
-      "revision": 1
+      "revision": 1,
+      "probe": "TP-A"
     },
     {
       "ticket": "2008-071",
@@ -1135,7 +1205,8 @@
       ],
       "actual": 197.0048,
       "verified": "2026-10-25T00:20:00+08:00",
-      "revision": 1
+      "revision": 1,
+      "probe": "TP-A"
     },
     {
       "ticket": "2008-072",
@@ -1151,7 +1222,8 @@
       ],
       "actual": 71.7335,
       "verified": "2026-10-25T00:20:00+08:00",
-      "revision": 1
+      "revision": 1,
+      "probe": "TP-A"
     },
     {
       "ticket": "2008-073",
@@ -1167,7 +1239,8 @@
       ],
       "actual": 61.1083,
       "verified": "2026-10-26T00:20:00+08:00",
-      "revision": 1
+      "revision": 1,
+      "probe": "TP-A"
     },
     {
       "ticket": "2008-074",
@@ -1183,7 +1256,8 @@
       ],
       "actual": 67.2707,
       "verified": "2026-10-26T00:20:00+08:00",
-      "revision": 1
+      "revision": 1,
+      "probe": "TP-A"
     },
     {
       "ticket": "2008-075",
@@ -1199,7 +1273,8 @@
       ],
       "actual": 221.9148,
       "verified": "2026-10-26T00:20:00+08:00",
-      "revision": 1
+      "revision": 1,
+      "probe": "TP-A"
     },
     {
       "ticket": "2008-076",
@@ -1215,7 +1290,8 @@
       ],
       "actual": 130.5664,
       "verified": "2026-10-26T00:20:00+08:00",
-      "revision": 1
+      "revision": 1,
+      "probe": "TP-A"
     },
     {
       "ticket": "2008-077",
@@ -1231,7 +1307,8 @@
       ],
       "actual": 153.952,
       "verified": "2026-10-27T00:20:00+08:00",
-      "revision": 1
+      "revision": 1,
+      "probe": "TP-A"
     },
     {
       "ticket": "2008-078",
@@ -1247,7 +1324,8 @@
       ],
       "actual": 263.6369,
       "verified": "2026-10-27T00:20:00+08:00",
-      "revision": 1
+      "revision": 1,
+      "probe": "TP-A"
     },
     {
       "ticket": "2008-079",
@@ -1263,7 +1341,8 @@
       ],
       "actual": 184.7022,
       "verified": "2026-10-27T00:20:00+08:00",
-      "revision": 1
+      "revision": 1,
+      "probe": "TP-A"
     },
     {
       "ticket": "2008-080",
@@ -1279,7 +1358,8 @@
       ],
       "actual": 194.8508,
       "verified": "2026-10-27T00:20:00+08:00",
-      "revision": 1
+      "revision": 1,
+      "probe": "TP-A"
     },
     {
       "ticket": "2008-081",
@@ -1295,7 +1375,8 @@
       ],
       "actual": 51.6348,
       "verified": "2026-10-28T00:20:00+08:00",
-      "revision": 1
+      "revision": 1,
+      "probe": "TP-A"
     },
     {
       "ticket": "2008-082",
@@ -1311,7 +1392,8 @@
       ],
       "actual": 165.8203,
       "verified": "2026-10-28T00:20:00+08:00",
-      "revision": 1
+      "revision": 1,
+      "probe": "TP-A"
     },
     {
       "ticket": "2008-083",
@@ -1327,7 +1409,8 @@
       ],
       "actual": 166.1263,
       "verified": "2026-10-28T00:20:00+08:00",
-      "revision": 1
+      "revision": 1,
+      "probe": "TP-A"
     },
     {
       "ticket": "2008-084",
@@ -1343,7 +1426,8 @@
       ],
       "actual": 381.619,
       "verified": "2026-10-28T00:20:00+08:00",
-      "revision": 1
+      "revision": 1,
+      "probe": "TP-A"
     },
     {
       "ticket": "2008-085",
@@ -1359,7 +1443,8 @@
       ],
       "actual": 312.0058,
       "verified": "2026-10-29T00:20:00+08:00",
-      "revision": 1
+      "revision": 1,
+      "probe": "TP-A"
     },
     {
       "ticket": "2008-086",
@@ -1375,7 +1460,8 @@
       ],
       "actual": 79.1576,
       "verified": "2026-10-29T00:20:00+08:00",
-      "revision": 1
+      "revision": 1,
+      "probe": "TP-A"
     },
     {
       "ticket": "2008-087",
@@ -1391,7 +1477,8 @@
       ],
       "actual": 113.0344,
       "verified": "2026-10-29T00:20:00+08:00",
-      "revision": 1
+      "revision": 1,
+      "probe": "TP-A"
     },
     {
       "ticket": "2008-088",
@@ -1407,7 +1494,8 @@
       ],
       "actual": 239.7804,
       "verified": "2026-10-29T00:20:00+08:00",
-      "revision": 1
+      "revision": 1,
+      "probe": "TP-A"
     },
     {
       "ticket": "2008-089",
@@ -1423,7 +1511,8 @@
       ],
       "actual": 129.8642,
       "verified": "2026-10-30T00:20:00+08:00",
-      "revision": 1
+      "revision": 1,
+      "probe": "TP-A"
     },
     {
       "ticket": "2008-090",
@@ -1439,7 +1528,8 @@
       ],
       "actual": 111.6979,
       "verified": "2026-10-30T00:20:00+08:00",
-      "revision": 1
+      "revision": 1,
+      "probe": "TP-A"
     },
     {
       "ticket": "2008-091",
@@ -1455,7 +1545,8 @@
       ],
       "actual": 46.1455,
       "verified": "2026-10-30T00:20:00+08:00",
-      "revision": 1
+      "revision": 1,
+      "probe": "TP-A"
     },
     {
       "ticket": "2008-092",
@@ -1471,7 +1562,8 @@
       ],
       "actual": 144.6199,
       "verified": "2026-10-30T00:20:00+08:00",
-      "revision": 1
+      "revision": 1,
+      "probe": "TP-A"
     },
     {
       "ticket": "2008-093",
@@ -1487,7 +1579,8 @@
       ],
       "actual": 269.5525,
       "verified": "2026-10-31T00:20:00+08:00",
-      "revision": 1
+      "revision": 1,
+      "probe": "TP-A"
     },
     {
       "ticket": "2008-094",
@@ -1503,7 +1596,8 @@
       ],
       "actual": 196.0417,
       "verified": "2026-10-31T22:20:00+08:00",
-      "revision": 1
+      "revision": 1,
+      "probe": "TP-A"
     },
     {
       "ticket": "2008-095",
@@ -1519,7 +1613,8 @@
       ],
       "actual": 81.4398,
       "verified": "2026-10-31T00:20:00+08:00",
-      "revision": 1
+      "revision": 1,
+      "probe": "TP-A"
     },
     {
       "ticket": "2008-096",
@@ -1535,7 +1630,8 @@
       ],
       "actual": 257.3607,
       "verified": "2026-10-31T00:20:00+08:00",
-      "revision": 1
+      "revision": 1,
+      "probe": "TP-A"
     },
     {
       "ticket": "2008-097",
@@ -1551,7 +1647,8 @@
       ],
       "actual": 89.5048,
       "verified": "2026-11-01T00:20:00+08:00",
-      "revision": 1
+      "revision": 1,
+      "probe": "TP-A"
     },
     {
       "ticket": "2008-098",
@@ -1567,7 +1664,8 @@
       ],
       "actual": 157.864,
       "verified": "2026-11-01T00:20:00+08:00",
-      "revision": 1
+      "revision": 1,
+      "probe": "TP-A"
     },
     {
       "ticket": "2008-099",
@@ -1583,7 +1681,8 @@
       ],
       "actual": 226.4371,
       "verified": "2026-11-01T00:20:00+08:00",
-      "revision": 1
+      "revision": 1,
+      "probe": "TP-A"
     },
     {
       "ticket": "2008-100",
@@ -1599,7 +1698,8 @@
       ],
       "actual": 69.4902,
       "verified": "2026-11-01T00:20:00+08:00",
-      "revision": 1
+      "revision": 1,
+      "probe": "TP-A"
     },
     {
       "ticket": "2008-101",
@@ -1615,7 +1715,8 @@
       ],
       "actual": 225.3759,
       "verified": "2026-11-02T00:20:00+08:00",
-      "revision": 1
+      "revision": 1,
+      "probe": "TP-A"
     },
     {
       "ticket": "2008-102",
@@ -1631,7 +1732,8 @@
       ],
       "actual": 181.0109,
       "verified": "2026-11-02T00:20:00+08:00",
-      "revision": 1
+      "revision": 1,
+      "probe": "TP-A"
     },
     {
       "ticket": "2008-103",
@@ -1647,7 +1749,8 @@
       ],
       "actual": 85.8598,
       "verified": "2026-11-02T00:20:00+08:00",
-      "revision": 1
+      "revision": 1,
+      "probe": "TP-A"
     },
     {
       "ticket": "2008-104",
@@ -1663,7 +1766,8 @@
       ],
       "actual": 287.1921,
       "verified": "2026-11-02T00:20:00+08:00",
-      "revision": 1
+      "revision": 1,
+      "probe": "TP-A"
     },
     {
       "ticket": "2008-105",
@@ -1679,7 +1783,8 @@
       ],
       "actual": 161.8914,
       "verified": "2026-11-03T00:20:00+08:00",
-      "revision": 1
+      "revision": 1,
+      "probe": "TP-A"
     },
     {
       "ticket": "2008-106",
@@ -1695,7 +1800,8 @@
       ],
       "actual": 54.8467,
       "verified": "2026-11-03T00:20:00+08:00",
-      "revision": 1
+      "revision": 1,
+      "probe": "TP-A"
     },
     {
       "ticket": "2008-107",
@@ -1711,7 +1817,8 @@
       ],
       "actual": 431.4794,
       "verified": "2026-11-03T00:20:00+08:00",
-      "revision": 1
+      "revision": 1,
+      "probe": "TP-A"
     },
     {
       "ticket": "2008-108",
@@ -1727,7 +1834,8 @@
       ],
       "actual": 216.9297,
       "verified": "2026-11-03T00:20:00+08:00",
-      "revision": 1
+      "revision": 1,
+      "probe": "TP-A"
     },
     {
       "ticket": "2008-109",
@@ -1743,7 +1851,8 @@
       ],
       "actual": 77.909,
       "verified": "2026-11-04T00:20:00+08:00",
-      "revision": 1
+      "revision": 1,
+      "probe": "TP-A"
     },
     {
       "ticket": "2008-110",
@@ -1759,7 +1868,8 @@
       ],
       "actual": 67.4075,
       "verified": "2026-11-04T00:20:00+08:00",
-      "revision": 1
+      "revision": 1,
+      "probe": "TP-A"
     },
     {
       "ticket": "2008-111",
@@ -1775,7 +1885,8 @@
       ],
       "actual": 79.2072,
       "verified": "2026-11-04T00:20:00+08:00",
-      "revision": 1
+      "revision": 1,
+      "probe": "TP-A"
     },
     {
       "ticket": "2008-112",
@@ -1791,7 +1902,8 @@
       ],
       "actual": 147.0413,
       "verified": "2026-11-04T00:20:00+08:00",
-      "revision": 1
+      "revision": 1,
+      "probe": "TP-A"
     },
     {
       "ticket": "2008-113",
@@ -1807,7 +1919,8 @@
       ],
       "actual": 247.1508,
       "verified": "2026-11-05T00:20:00+08:00",
-      "revision": 1
+      "revision": 1,
+      "probe": "TP-A"
     },
     {
       "ticket": "2008-114",
@@ -1823,7 +1936,8 @@
       ],
       "actual": 216.0475,
       "verified": "2026-11-05T00:20:00+08:00",
-      "revision": 1
+      "revision": 1,
+      "probe": "TP-A"
     },
     {
       "ticket": "2008-115",
@@ -1839,7 +1953,8 @@
       ],
       "actual": 85.2752,
       "verified": "2026-11-05T00:20:00+08:00",
-      "revision": 1
+      "revision": 1,
+      "probe": "TP-A"
     },
     {
       "ticket": "2008-116",
@@ -1855,7 +1970,8 @@
       ],
       "actual": 200.0849,
       "verified": "2026-11-05T00:20:00+08:00",
-      "revision": 1
+      "revision": 1,
+      "probe": "TP-A"
     },
     {
       "ticket": "2008-117",
@@ -1871,7 +1987,8 @@
       ],
       "actual": 238.869,
       "verified": "2026-11-06T00:20:00+08:00",
-      "revision": 1
+      "revision": 1,
+      "probe": "TP-A"
     },
     {
       "ticket": "2008-118",
@@ -1887,7 +2004,8 @@
       ],
       "actual": 193.1783,
       "verified": "2026-11-06T00:20:00+08:00",
-      "revision": 1
+      "revision": 1,
+      "probe": "TP-A"
     },
     {
       "ticket": "2008-119",
@@ -1903,7 +2021,8 @@
       ],
       "actual": 201.4934,
       "verified": "2026-11-06T00:20:00+08:00",
-      "revision": 1
+      "revision": 1,
+      "probe": "TP-A"
     },
     {
       "ticket": "2008-120",
@@ -1919,7 +2038,8 @@
       ],
       "actual": 245.9847,
       "verified": "2026-11-06T00:20:00+08:00",
-      "revision": 1
+      "revision": 1,
+      "probe": "TP-A"
     },
     {
       "ticket": "2008-121",
@@ -1935,7 +2055,8 @@
       ],
       "actual": 217.3561,
       "verified": "2026-11-07T00:20:00+08:00",
-      "revision": 1
+      "revision": 1,
+      "probe": "TP-A"
     },
     {
       "ticket": "2008-122",
@@ -1951,7 +2072,8 @@
       ],
       "actual": 155.8806,
       "verified": "2026-11-07T00:20:00+08:00",
-      "revision": 1
+      "revision": 1,
+      "probe": "TP-A"
     },
     {
       "ticket": "2008-123",
@@ -1967,7 +2089,8 @@
       ],
       "actual": 74.2076,
       "verified": "2026-11-07T00:20:00+08:00",
-      "revision": 1
+      "revision": 1,
+      "probe": "TP-A"
     },
     {
       "ticket": "2008-124",
@@ -1983,7 +2106,8 @@
       ],
       "actual": 78.5428,
       "verified": "2026-11-07T00:20:00+08:00",
-      "revision": 1
+      "revision": 1,
+      "probe": "TP-A"
     },
     {
       "ticket": "2008-125",
@@ -1999,7 +2123,8 @@
       ],
       "actual": 170.3627,
       "verified": "2026-11-08T22:20:00+08:00",
-      "revision": 1
+      "revision": 1,
+      "probe": "TP-A"
     },
     {
       "ticket": "2008-126",
@@ -2015,7 +2140,8 @@
       ],
       "actual": 375.6503,
       "verified": "2026-11-08T00:20:00+08:00",
-      "revision": 1
+      "revision": 1,
+      "probe": "TP-A"
     },
     {
       "ticket": "2008-127",
@@ -2031,7 +2157,8 @@
       ],
       "actual": 185.1729,
       "verified": "2026-11-08T00:20:00+08:00",
-      "revision": 1
+      "revision": 1,
+      "probe": "TP-A"
     },
     {
       "ticket": "2008-128",
@@ -2047,7 +2174,8 @@
       ],
       "actual": 48.7843,
       "verified": "2026-11-08T00:20:00+08:00",
-      "revision": 1
+      "revision": 1,
+      "probe": "TP-A"
     },
     {
       "ticket": "2008-129",
@@ -2063,7 +2191,8 @@
       ],
       "actual": 133.2342,
       "verified": "2026-11-09T00:20:00+08:00",
-      "revision": 1
+      "revision": 1,
+      "probe": "TP-A"
     },
     {
       "ticket": "2008-130",
@@ -2079,7 +2208,8 @@
       ],
       "actual": 205.4336,
       "verified": "2026-11-09T00:20:00+08:00",
-      "revision": 1
+      "revision": 1,
+      "probe": "TP-A"
     },
     {
       "ticket": "2008-131",
@@ -2095,7 +2225,8 @@
       ],
       "actual": 286.2856,
       "verified": "2026-11-09T00:20:00+08:00",
-      "revision": 1
+      "revision": 1,
+      "probe": "TP-A"
     },
     {
       "ticket": "2008-132",
@@ -2111,7 +2242,8 @@
       ],
       "actual": 73.209,
       "verified": "2026-11-09T00:20:00+08:00",
-      "revision": 1
+      "revision": 1,
+      "probe": "TP-A"
     },
     {
       "ticket": "2008-133",
@@ -2127,7 +2259,8 @@
       ],
       "actual": 339.0228,
       "verified": "2026-11-10T00:20:00+08:00",
-      "revision": 1
+      "revision": 1,
+      "probe": "TP-A"
     },
     {
       "ticket": "2008-134",
@@ -2143,7 +2276,8 @@
       ],
       "actual": 170.3691,
       "verified": "2026-11-10T00:20:00+08:00",
-      "revision": 1
+      "revision": 1,
+      "probe": "TP-A"
     },
     {
       "ticket": "2008-135",
@@ -2159,7 +2293,8 @@
       ],
       "actual": 120.9788,
       "verified": "2026-11-10T00:20:00+08:00",
-      "revision": 1
+      "revision": 1,
+      "probe": "TP-A"
     },
     {
       "ticket": "2008-136",
@@ -2175,7 +2310,8 @@
       ],
       "actual": 68.0296,
       "verified": "2026-11-10T00:20:00+08:00",
-      "revision": 1
+      "revision": 1,
+      "probe": "TP-A"
     },
     {
       "ticket": "2008-137",
@@ -2191,7 +2327,8 @@
       ],
       "actual": 85.5586,
       "verified": "2026-11-11T00:20:00+08:00",
-      "revision": 1
+      "revision": 1,
+      "probe": "TP-A"
     },
     {
       "ticket": "2008-138",
@@ -2207,7 +2344,8 @@
       ],
       "actual": 200.3395,
       "verified": "2026-11-11T00:20:00+08:00",
-      "revision": 1
+      "revision": 1,
+      "probe": "TP-A"
     },
     {
       "ticket": "2008-139",
@@ -2223,7 +2361,8 @@
       ],
       "actual": 134.916,
       "verified": "2026-11-11T00:20:00+08:00",
-      "revision": 1
+      "revision": 1,
+      "probe": "TP-A"
     },
     {
       "ticket": "2008-140",
@@ -2239,7 +2378,8 @@
       ],
       "actual": 78.4218,
       "verified": "2026-11-11T00:20:00+08:00",
-      "revision": 1
+      "revision": 1,
+      "probe": "TP-A"
     },
     {
       "ticket": "2008-141",
@@ -2255,7 +2395,8 @@
       ],
       "actual": 91.6615,
       "verified": "2026-11-12T00:20:00+08:00",
-      "revision": 1
+      "revision": 1,
+      "probe": "TP-A"
     },
     {
       "ticket": "2008-142",
@@ -2271,7 +2412,8 @@
       ],
       "actual": 267.8036,
       "verified": "2026-11-12T00:20:00+08:00",
-      "revision": 1
+      "revision": 1,
+      "probe": "TP-A"
     },
     {
       "ticket": "2008-143",
@@ -2287,7 +2429,8 @@
       ],
       "actual": 146.729,
       "verified": "2026-11-12T00:20:00+08:00",
-      "revision": 1
+      "revision": 1,
+      "probe": "TP-A"
     },
     {
       "ticket": "2008-144",
@@ -2303,7 +2446,8 @@
       ],
       "actual": 113.7263,
       "verified": "2026-11-12T00:20:00+08:00",
-      "revision": 1
+      "revision": 1,
+      "probe": "TP-A"
     },
     {
       "ticket": "2008-145",
@@ -2319,7 +2463,8 @@
       ],
       "actual": 83.9428,
       "verified": "2026-11-13T00:20:00+08:00",
-      "revision": 1
+      "revision": 1,
+      "probe": "TP-A"
     },
     {
       "ticket": "2008-146",
@@ -2335,7 +2480,8 @@
       ],
       "actual": 288.743,
       "verified": "2026-11-13T00:20:00+08:00",
-      "revision": 1
+      "revision": 1,
+      "probe": "TP-A"
     },
     {
       "ticket": "2008-147",
@@ -2351,7 +2497,8 @@
       ],
       "actual": 136.2644,
       "verified": "2026-11-13T00:20:00+08:00",
-      "revision": 1
+      "revision": 1,
+      "probe": "TP-A"
     },
     {
       "ticket": "2008-148",
@@ -2367,7 +2514,8 @@
       ],
       "actual": 93.7206,
       "verified": "2026-11-13T00:20:00+08:00",
-      "revision": 1
+      "revision": 1,
+      "probe": "TP-A"
     },
     {
       "ticket": "2008-149",
@@ -2383,7 +2531,8 @@
       ],
       "actual": 182.6728,
       "verified": "2026-11-14T00:20:00+08:00",
-      "revision": 1
+      "revision": 1,
+      "probe": "TP-A"
     },
     {
       "ticket": "2008-150",
@@ -2399,7 +2548,8 @@
       ],
       "actual": 191.6768,
       "verified": "2026-11-14T00:20:00+08:00",
-      "revision": 1
+      "revision": 1,
+      "probe": "TP-A"
     },
     {
       "ticket": "2008-151",
@@ -2415,7 +2565,8 @@
       ],
       "actual": 116.1894,
       "verified": "2026-11-14T00:20:00+08:00",
-      "revision": 1
+      "revision": 1,
+      "probe": "TP-A"
     },
     {
       "ticket": "2008-152",
@@ -2431,7 +2582,8 @@
       ],
       "actual": 165.4303,
       "verified": "2026-11-14T00:20:00+08:00",
-      "revision": 1
+      "revision": 1,
+      "probe": "TP-A"
     },
     {
       "ticket": "2008-153",
@@ -2447,7 +2599,8 @@
       ],
       "actual": 254.1341,
       "verified": "2026-11-15T00:20:00+08:00",
-      "revision": 1
+      "revision": 1,
+      "probe": "TP-A"
     },
     {
       "ticket": "2008-154",
@@ -2463,7 +2616,8 @@
       ],
       "actual": 62.9806,
       "verified": "2026-11-15T00:20:00+08:00",
-      "revision": 1
+      "revision": 1,
+      "probe": "TP-A"
     },
     {
       "ticket": "2008-155",
@@ -2479,7 +2633,8 @@
       ],
       "actual": 117.5912,
       "verified": "2026-11-15T00:20:00+08:00",
-      "revision": 1
+      "revision": 1,
+      "probe": "TP-A"
     },
     {
       "ticket": "2008-156",
@@ -2495,7 +2650,8 @@
       ],
       "actual": 78.8118,
       "verified": "2026-11-15T22:20:00+08:00",
-      "revision": 1
+      "revision": 1,
+      "probe": "TP-A"
     },
     {
       "ticket": "2008-157",
@@ -2511,7 +2667,8 @@
       ],
       "actual": 328.9689,
       "verified": "2026-11-16T00:20:00+08:00",
-      "revision": 1
+      "revision": 1,
+      "probe": "TP-A"
     },
     {
       "ticket": "2008-158",
@@ -2527,7 +2684,8 @@
       ],
       "actual": 72.7058,
       "verified": "2026-11-16T00:20:00+08:00",
-      "revision": 1
+      "revision": 1,
+      "probe": "TP-A"
     },
     {
       "ticket": "2008-159",
@@ -2543,7 +2701,8 @@
       ],
       "actual": 402.3273,
       "verified": "2026-11-16T00:20:00+08:00",
-      "revision": 1
+      "revision": 1,
+      "probe": "TP-A"
     },
     {
       "ticket": "2008-160",
@@ -2559,7 +2718,8 @@
       ],
       "actual": 35.3488,
       "verified": "2026-11-16T00:20:00+08:00",
-      "revision": 1
+      "revision": 1,
+      "probe": "TP-A"
     },
     {
       "ticket": "2008-161",
@@ -2575,7 +2735,8 @@
       ],
       "actual": 160.9093,
       "verified": "2026-11-17T00:20:00+08:00",
-      "revision": 1
+      "revision": 1,
+      "probe": "TP-A"
     },
     {
       "ticket": "2008-162",
@@ -2591,7 +2752,8 @@
       ],
       "actual": 176.7252,
       "verified": "2026-11-17T00:20:00+08:00",
-      "revision": 1
+      "revision": 1,
+      "probe": "TP-A"
     },
     {
       "ticket": "2008-163",
@@ -2607,7 +2769,8 @@
       ],
       "actual": 238.8271,
       "verified": "2026-11-17T00:20:00+08:00",
-      "revision": 1
+      "revision": 1,
+      "probe": "TP-A"
     },
     {
       "ticket": "2008-164",
@@ -2623,7 +2786,8 @@
       ],
       "actual": 93.7521,
       "verified": "2026-11-17T00:20:00+08:00",
-      "revision": 1
+      "revision": 1,
+      "probe": "TP-A"
     },
     {
       "ticket": "2008-165",
@@ -2639,7 +2803,8 @@
       ],
       "actual": 194.1492,
       "verified": "2026-11-18T00:20:00+08:00",
-      "revision": 1
+      "revision": 1,
+      "probe": "TP-A"
     },
     {
       "ticket": "2008-166",
@@ -2655,7 +2820,8 @@
       ],
       "actual": 143.4816,
       "verified": "2026-11-18T00:20:00+08:00",
-      "revision": 1
+      "revision": 1,
+      "probe": "TP-A"
     },
     {
       "ticket": "2008-167",
@@ -2671,7 +2837,8 @@
       ],
       "actual": 212.6915,
       "verified": "2026-11-18T00:20:00+08:00",
-      "revision": 1
+      "revision": 1,
+      "probe": "TP-A"
     },
     {
       "ticket": "2008-168",
@@ -2687,7 +2854,8 @@
       ],
       "actual": 78.471,
       "verified": "2026-11-18T00:20:00+08:00",
-      "revision": 1
+      "revision": 1,
+      "probe": "TP-A"
     },
     {
       "ticket": "2008-169",
@@ -2703,7 +2871,8 @@
       ],
       "actual": 65.0003,
       "verified": "2026-11-19T00:20:00+08:00",
-      "revision": 1
+      "revision": 1,
+      "probe": "TP-A"
     },
     {
       "ticket": "2008-170",
@@ -2719,7 +2888,8 @@
       ],
       "actual": 117.1537,
       "verified": "2026-11-19T00:20:00+08:00",
-      "revision": 1
+      "revision": 1,
+      "probe": "TP-A"
     },
     {
       "ticket": "2008-171",
@@ -2735,7 +2905,8 @@
       ],
       "actual": 101.872,
       "verified": "2026-11-19T00:20:00+08:00",
-      "revision": 1
+      "revision": 1,
+      "probe": "TP-A"
     },
     {
       "ticket": "2008-172",
@@ -2751,7 +2922,8 @@
       ],
       "actual": 158.2136,
       "verified": "2026-11-19T00:20:00+08:00",
-      "revision": 1
+      "revision": 1,
+      "probe": "TP-A"
     },
     {
       "ticket": "2008-173",
@@ -2767,7 +2939,8 @@
       ],
       "actual": 88.9583,
       "verified": "2026-11-20T00:20:00+08:00",
-      "revision": 1
+      "revision": 1,
+      "probe": "TP-A"
     },
     {
       "ticket": "2008-174",
@@ -2783,7 +2956,8 @@
       ],
       "actual": 184.4092,
       "verified": "2026-11-20T00:20:00+08:00",
-      "revision": 1
+      "revision": 1,
+      "probe": "TP-A"
     },
     {
       "ticket": "2008-175",
@@ -2799,7 +2973,8 @@
       ],
       "actual": 195.7103,
       "verified": "2026-11-20T00:20:00+08:00",
-      "revision": 1
+      "revision": 1,
+      "probe": "TP-A"
     },
     {
       "ticket": "2008-176",
@@ -2815,7 +2990,8 @@
       ],
       "actual": 301.7164,
       "verified": "2026-11-20T00:20:00+08:00",
-      "revision": 1
+      "revision": 1,
+      "probe": "TP-A"
     },
     {
       "ticket": "2008-177",
@@ -2831,7 +3007,8 @@
       ],
       "actual": 76.0911,
       "verified": "2026-11-21T00:20:00+08:00",
-      "revision": 1
+      "revision": 1,
+      "probe": "TP-A"
     },
     {
       "ticket": "2008-178",
@@ -2847,7 +3024,8 @@
       ],
       "actual": 93.3895,
       "verified": "2026-11-21T00:20:00+08:00",
-      "revision": 1
+      "revision": 1,
+      "probe": "TP-A"
     },
     {
       "ticket": "2008-179",
@@ -2863,7 +3041,8 @@
       ],
       "actual": 147.444,
       "verified": "2026-11-21T00:20:00+08:00",
-      "revision": 1
+      "revision": 1,
+      "probe": "TP-A"
     },
     {
       "ticket": "2008-180",
@@ -2879,7 +3058,8 @@
       ],
       "actual": 117.0267,
       "verified": "2026-11-21T00:20:00+08:00",
-      "revision": 1
+      "revision": 1,
+      "probe": "TP-A"
     },
     {
       "ticket": "2008-181",
@@ -2895,7 +3075,8 @@
       ],
       "actual": 399.2303,
       "verified": "2026-11-22T00:20:00+08:00",
-      "revision": 1
+      "revision": 1,
+      "probe": "TP-A"
     },
     {
       "ticket": "2008-182",
@@ -2911,7 +3092,8 @@
       ],
       "actual": 86.8602,
       "verified": "2026-11-22T00:20:00+08:00",
-      "revision": 1
+      "revision": 1,
+      "probe": "TP-A"
     },
     {
       "ticket": "2008-183",
@@ -2927,7 +3109,8 @@
       ],
       "actual": 146.722,
       "verified": "2026-11-22T00:20:00+08:00",
-      "revision": 1
+      "revision": 1,
+      "probe": "TP-A"
     },
     {
       "ticket": "2008-184",
@@ -2943,7 +3126,8 @@
       ],
       "actual": 186.8216,
       "verified": "2026-11-22T00:20:00+08:00",
-      "revision": 1
+      "revision": 1,
+      "probe": "TP-A"
     },
     {
       "ticket": "2008-185",
@@ -2959,7 +3143,8 @@
       ],
       "actual": 202.3297,
       "verified": "2026-11-23T00:20:00+08:00",
-      "revision": 1
+      "revision": 1,
+      "probe": "TP-A"
     },
     {
       "ticket": "2008-186",
@@ -2975,7 +3160,8 @@
       ],
       "actual": 267.0933,
       "verified": "2026-11-23T00:20:00+08:00",
-      "revision": 1
+      "revision": 1,
+      "probe": "TP-A"
     },
     {
       "ticket": "2008-187",
@@ -2991,7 +3177,8 @@
       ],
       "actual": 298.6042,
       "verified": "2026-11-23T22:20:00+08:00",
-      "revision": 1
+      "revision": 1,
+      "probe": "TP-A"
     },
     {
       "ticket": "2008-188",
@@ -3007,7 +3194,8 @@
       ],
       "actual": 167.8819,
       "verified": "2026-11-23T00:20:00+08:00",
-      "revision": 1
+      "revision": 1,
+      "probe": "TP-A"
     },
     {
       "ticket": "2008-189",
@@ -3023,7 +3211,8 @@
       ],
       "actual": 331.4038,
       "verified": "2026-11-24T00:20:00+08:00",
-      "revision": 1
+      "revision": 1,
+      "probe": "TP-A"
     },
     {
       "ticket": "2008-190",
@@ -3039,7 +3228,8 @@
       ],
       "actual": 335.0532,
       "verified": "2026-11-24T00:20:00+08:00",
-      "revision": 1
+      "revision": 1,
+      "probe": "TP-A"
     },
     {
       "ticket": "2008-191",
@@ -3055,7 +3245,8 @@
       ],
       "actual": 65.188,
       "verified": "2026-11-24T00:20:00+08:00",
-      "revision": 1
+      "revision": 1,
+      "probe": "TP-A"
     },
     {
       "ticket": "2008-192",
@@ -3071,7 +3262,8 @@
       ],
       "actual": 333.5644,
       "verified": "2026-11-24T00:20:00+08:00",
-      "revision": 1
+      "revision": 1,
+      "probe": "TP-A"
     },
     {
       "ticket": "2008-193",
@@ -3087,7 +3279,8 @@
       ],
       "actual": 166.741,
       "verified": "2026-11-25T00:20:00+08:00",
-      "revision": 1
+      "revision": 1,
+      "probe": "TP-B"
     },
     {
       "ticket": "2008-194",
@@ -3103,7 +3296,8 @@
       ],
       "actual": 175.3534,
       "verified": "2026-11-25T00:20:00+08:00",
-      "revision": 1
+      "revision": 1,
+      "probe": "TP-A"
     },
     {
       "ticket": "2008-195",
@@ -3119,7 +3313,8 @@
       ],
       "actual": 192.6767,
       "verified": "2026-11-25T00:20:00+08:00",
-      "revision": 1
+      "revision": 1,
+      "probe": "TP-B"
     },
     {
       "ticket": "2008-196",
@@ -3135,7 +3330,8 @@
       ],
       "actual": 319.9259,
       "verified": "2026-11-25T00:20:00+08:00",
-      "revision": 1
+      "revision": 1,
+      "probe": "TP-B"
     },
     {
       "ticket": "2008-197",
@@ -3151,7 +3347,8 @@
       ],
       "actual": 75.0458,
       "verified": "2026-11-26T00:20:00+08:00",
-      "revision": 1
+      "revision": 1,
+      "probe": "TP-A"
     },
     {
       "ticket": "2008-198",
@@ -3167,7 +3364,8 @@
       ],
       "actual": 100.3895,
       "verified": "2026-11-26T00:20:00+08:00",
-      "revision": 1
+      "revision": 1,
+      "probe": "TP-A"
     },
     {
       "ticket": "2008-199",
@@ -3183,7 +3381,8 @@
       ],
       "actual": 61.1923,
       "verified": "2026-11-26T00:20:00+08:00",
-      "revision": 1
+      "revision": 1,
+      "probe": "TP-B"
     },
     {
       "ticket": "2008-200",
@@ -3199,7 +3398,8 @@
       ],
       "actual": 240.0437,
       "verified": "2026-11-26T00:20:00+08:00",
-      "revision": 1
+      "revision": 1,
+      "probe": "TP-B"
     },
     {
       "ticket": "2008-201",
@@ -3215,7 +3415,8 @@
       ],
       "actual": 259.6174,
       "verified": "2026-11-27T00:20:00+08:00",
-      "revision": 1
+      "revision": 1,
+      "probe": "TP-B"
     },
     {
       "ticket": "2008-202",
@@ -3231,7 +3432,8 @@
       ],
       "actual": 101.9172,
       "verified": "2026-11-27T00:20:00+08:00",
-      "revision": 1
+      "revision": 1,
+      "probe": "TP-B"
     },
     {
       "ticket": "2008-203",
@@ -3247,7 +3449,8 @@
       ],
       "actual": 333.366,
       "verified": "2026-11-27T00:20:00+08:00",
-      "revision": 1
+      "revision": 1,
+      "probe": "TP-A"
     },
     {
       "ticket": "2008-204",
@@ -3263,7 +3466,8 @@
       ],
       "actual": 139.6346,
       "verified": "2026-11-27T00:20:00+08:00",
-      "revision": 1
+      "revision": 1,
+      "probe": "TP-A"
     },
     {
       "ticket": "2008-205",
@@ -3279,7 +3483,8 @@
       ],
       "actual": null,
       "verified": null,
-      "revision": 1
+      "revision": 1,
+      "probe": "TP-B"
     },
     {
       "ticket": "2008-206",
@@ -3295,7 +3500,8 @@
       ],
       "actual": null,
       "verified": null,
-      "revision": 1
+      "revision": 1,
+      "probe": "TP-B"
     },
     {
       "ticket": "2008-207",
@@ -3311,7 +3517,8 @@
       ],
       "actual": null,
       "verified": null,
-      "revision": 1
+      "revision": 1,
+      "probe": "TP-B"
     },
     {
       "ticket": "2008-208",
@@ -3327,7 +3534,8 @@
       ],
       "actual": null,
       "verified": null,
-      "revision": 1
+      "revision": 1,
+      "probe": "TP-B"
     },
     {
       "ticket": "2008-209",
@@ -3343,7 +3551,8 @@
       ],
       "actual": null,
       "verified": null,
-      "revision": 1
+      "revision": 1,
+      "probe": "TP-B"
     },
     {
       "ticket": "2008-210",
@@ -3359,7 +3568,8 @@
       ],
       "actual": null,
       "verified": null,
-      "revision": 1
+      "revision": 1,
+      "probe": "TP-B"
     },
     {
       "ticket": "2008-211",
@@ -3375,7 +3585,8 @@
       ],
       "actual": null,
       "verified": null,
-      "revision": 1
+      "revision": 1,
+      "probe": "TP-B"
     },
     {
       "ticket": "2008-212",
@@ -3391,7 +3602,8 @@
       ],
       "actual": null,
       "verified": null,
-      "revision": 1
+      "revision": 1,
+      "probe": "TP-B"
     },
     {
       "ticket": "2008-213",
@@ -3407,7 +3619,8 @@
       ],
       "actual": null,
       "verified": null,
-      "revision": 1
+      "revision": 1,
+      "probe": "TP-B"
     },
     {
       "ticket": "2008-214",
@@ -3423,7 +3636,8 @@
       ],
       "actual": null,
       "verified": null,
-      "revision": 1
+      "revision": 1,
+      "probe": "TP-B"
     },
     {
       "ticket": "2008-215",
@@ -3439,7 +3653,8 @@
       ],
       "actual": null,
       "verified": null,
-      "revision": 1
+      "revision": 1,
+      "probe": "TP-B"
     },
     {
       "ticket": "2008-216",
@@ -3455,7 +3670,8 @@
       ],
       "actual": null,
       "verified": null,
-      "revision": 1
+      "revision": 1,
+      "probe": "TP-B"
     },
     {
       "ticket": "2008-217",
@@ -3471,7 +3687,8 @@
       ],
       "actual": null,
       "verified": null,
-      "revision": 1
+      "revision": 1,
+      "probe": "TP-B"
     },
     {
       "ticket": "2008-218",
@@ -3487,7 +3704,8 @@
       ],
       "actual": null,
       "verified": null,
-      "revision": 1
+      "revision": 1,
+      "probe": "TP-B"
     },
     {
       "ticket": "2008-219",
@@ -3503,7 +3721,8 @@
       ],
       "actual": null,
       "verified": null,
-      "revision": 1
+      "revision": 1,
+      "probe": "TP-B"
     },
     {
       "ticket": "2008-220",
@@ -3519,7 +3738,8 @@
       ],
       "actual": null,
       "verified": null,
-      "revision": 1
+      "revision": 1,
+      "probe": "TP-B"
     },
     {
       "ticket": "2008-221",
@@ -3535,7 +3755,8 @@
       ],
       "actual": null,
       "verified": null,
-      "revision": 1
+      "revision": 1,
+      "probe": "TP-B"
     },
     {
       "ticket": "2008-222",
@@ -3551,7 +3772,8 @@
       ],
       "actual": null,
       "verified": null,
-      "revision": 1
+      "revision": 1,
+      "probe": "TP-B"
     },
     {
       "ticket": "2008-223",
@@ -3567,7 +3789,8 @@
       ],
       "actual": null,
       "verified": null,
-      "revision": 1
+      "revision": 1,
+      "probe": "TP-B"
     },
     {
       "ticket": "2008-224",
@@ -3583,7 +3806,8 @@
       ],
       "actual": null,
       "verified": null,
-      "revision": 1
+      "revision": 1,
+      "probe": "TP-B"
     },
     {
       "ticket": "2008-225",
@@ -3599,7 +3823,8 @@
       ],
       "actual": null,
       "verified": null,
-      "revision": 1
+      "revision": 1,
+      "probe": "TP-B"
     },
     {
       "ticket": "2008-226",
@@ -3615,7 +3840,8 @@
       ],
       "actual": null,
       "verified": null,
-      "revision": 1
+      "revision": 1,
+      "probe": "TP-B"
     },
     {
       "ticket": "2008-227",
@@ -3631,7 +3857,8 @@
       ],
       "actual": null,
       "verified": null,
-      "revision": 1
+      "revision": 1,
+      "probe": "TP-B"
     },
     {
       "ticket": "2008-228",
@@ -3647,7 +3874,8 @@
       ],
       "actual": null,
       "verified": null,
-      "revision": 1
+      "revision": 1,
+      "probe": "TP-B"
     },
     {
       "ticket": "2008-229",
@@ -3663,7 +3891,8 @@
       ],
       "actual": null,
       "verified": null,
-      "revision": 1
+      "revision": 1,
+      "probe": "TP-B"
     },
     {
       "ticket": "2008-230",
@@ -3679,7 +3908,8 @@
       ],
       "actual": null,
       "verified": null,
-      "revision": 1
+      "revision": 1,
+      "probe": "TP-B"
     },
     {
       "ticket": "2008-231",
@@ -3695,7 +3925,8 @@
       ],
       "actual": null,
       "verified": null,
-      "revision": 1
+      "revision": 1,
+      "probe": "TP-B"
     },
     {
       "ticket": "2008-232",
@@ -3711,7 +3942,8 @@
       ],
       "actual": null,
       "verified": null,
-      "revision": 1
+      "revision": 1,
+      "probe": "TP-B"
     },
     {
       "ticket": "2008-233",
@@ -3727,7 +3959,8 @@
       ],
       "actual": null,
       "verified": null,
-      "revision": 1
+      "revision": 1,
+      "probe": "TP-B"
     },
     {
       "ticket": "2008-234",
@@ -3743,7 +3976,8 @@
       ],
       "actual": null,
       "verified": null,
-      "revision": 1
+      "revision": 1,
+      "probe": "TP-B"
     },
     {
       "ticket": "2008-235",
@@ -3759,7 +3993,8 @@
       ],
       "actual": null,
       "verified": null,
-      "revision": 1
+      "revision": 1,
+      "probe": "TP-B"
     },
     {
       "ticket": "2008-236",
@@ -3775,7 +4010,8 @@
       ],
       "actual": null,
       "verified": null,
-      "revision": 1
+      "revision": 1,
+      "probe": "TP-B"
     },
     {
       "ticket": "2008-237",
@@ -3791,7 +4027,8 @@
       ],
       "actual": null,
       "verified": null,
-      "revision": 1
+      "revision": 1,
+      "probe": "TP-B"
     },
     {
       "ticket": "2008-238",
@@ -3807,7 +4044,8 @@
       ],
       "actual": null,
       "verified": null,
-      "revision": 1
+      "revision": 1,
+      "probe": "TP-B"
     },
     {
       "ticket": "2008-239",
@@ -3823,7 +4061,8 @@
       ],
       "actual": null,
       "verified": null,
-      "revision": 1
+      "revision": 1,
+      "probe": "TP-B"
     },
     {
       "ticket": "2008-240",
@@ -3839,7 +4078,8 @@
       ],
       "actual": null,
       "verified": null,
-      "revision": 1
+      "revision": 1,
+      "probe": "TP-B"
     },
     {
       "ticket": "2008-241",
@@ -3855,7 +4095,8 @@
       ],
       "actual": null,
       "verified": null,
-      "revision": 1
+      "revision": 1,
+      "probe": "TP-B"
     },
     {
       "ticket": "2008-242",
@@ -3871,7 +4112,8 @@
       ],
       "actual": null,
       "verified": null,
-      "revision": 1
+      "revision": 1,
+      "probe": "TP-B"
     },
     {
       "ticket": "2008-243",
@@ -3887,7 +4129,8 @@
       ],
       "actual": null,
       "verified": null,
-      "revision": 1
+      "revision": 1,
+      "probe": "TP-B"
     },
     {
       "ticket": "2008-244",
@@ -3903,7 +4146,8 @@
       ],
       "actual": null,
       "verified": null,
-      "revision": 1
+      "revision": 1,
+      "probe": "TP-B"
     },
     {
       "ticket": "2008-245",
@@ -3919,7 +4163,8 @@
       ],
       "actual": null,
       "verified": null,
-      "revision": 1
+      "revision": 1,
+      "probe": "TP-B"
     },
     {
       "ticket": "2008-246",
@@ -3935,7 +4180,8 @@
       ],
       "actual": null,
       "verified": null,
-      "revision": 1
+      "revision": 1,
+      "probe": "TP-B"
     },
     {
       "ticket": "2008-247",
@@ -3951,7 +4197,8 @@
       ],
       "actual": null,
       "verified": null,
-      "revision": 1
+      "revision": 1,
+      "probe": "TP-B"
     },
     {
       "ticket": "2008-248",
@@ -3967,7 +4214,8 @@
       ],
       "actual": null,
       "verified": null,
-      "revision": 1
+      "revision": 1,
+      "probe": "TP-B"
     },
     {
       "ticket": "2008-249",
@@ -3983,7 +4231,8 @@
       ],
       "actual": null,
       "verified": null,
-      "revision": 1
+      "revision": 1,
+      "probe": "TP-B"
     },
     {
       "ticket": "2008-250",
@@ -3999,7 +4248,8 @@
       ],
       "actual": null,
       "verified": null,
-      "revision": 1
+      "revision": 1,
+      "probe": "TP-B"
     },
     {
       "ticket": "2008-251",
@@ -4015,7 +4265,8 @@
       ],
       "actual": null,
       "verified": null,
-      "revision": 1
+      "revision": 1,
+      "probe": "TP-B"
     },
     {
       "ticket": "2008-252",
@@ -4031,7 +4282,8 @@
       ],
       "actual": null,
       "verified": null,
-      "revision": 1
+      "revision": 1,
+      "probe": "TP-B"
     },
     {
       "ticket": "2008-211",
@@ -4047,7 +4299,8 @@
       ],
       "actual": null,
       "verified": null,
-      "revision": 1
+      "revision": 1,
+      "probe": "TP-B"
     },
     {
       "ticket": "2008-213",
@@ -4063,7 +4316,8 @@
       ],
       "actual": null,
       "verified": null,
-      "revision": 2
+      "revision": 2,
+      "probe": "TP-B"
     },
     {
       "ticket": "2008-219",
@@ -4079,7 +4333,8 @@
       ],
       "actual": null,
       "verified": null,
-      "revision": 1
+      "revision": 1,
+      "probe": "TP-B"
     },
     {
       "ticket": "2008-217",
@@ -4095,7 +4350,8 @@
       ],
       "actual": null,
       "verified": null,
-      "revision": 9
+      "revision": 9,
+      "probe": "TP-B"
     },
     {
       "ticket": "2008-ERROR",
@@ -4111,7 +4367,8 @@
       ],
       "actual": null,
       "verified": null,
-      "revision": 1
+      "revision": 1,
+      "probe": "TP-B"
     },
     {
       "ticket": "2008-AFTER",
@@ -4127,7 +4384,115 @@
       ],
       "actual": 1,
       "verified": "2026-11-30T08:00:00+08:00",
-      "revision": 1
+      "revision": 1,
+      "probe": "TP-B"
+    }
+  ],
+  "calibrations":   [
+    {
+      "probe": "TP-B",
+      "zone": "预浸区",
+      "measured": 8.4167,
+      "reference": 6.9509,
+      "confirmed": "2026-11-29T06:10:00+08:00"
+    },
+    {
+      "probe": "TP-B",
+      "zone": "预浸区",
+      "measured": 14.4232,
+      "reference": 13.1838,
+      "confirmed": "2026-11-29T06:11:00+08:00"
+    },
+    {
+      "probe": "TP-B",
+      "zone": "预浸区",
+      "measured": 20.8279,
+      "reference": 19.3743,
+      "confirmed": "2026-11-29T06:12:00+08:00"
+    },
+    {
+      "probe": "TP-B",
+      "zone": "预浸区",
+      "measured": 28.5168,
+      "reference": 26.9326,
+      "confirmed": "2026-11-29T06:13:00+08:00"
+    },
+    {
+      "probe": "TP-B",
+      "zone": "预浸区",
+      "measured": 34.2091,
+      "reference": 33.2356,
+      "confirmed": "2026-11-29T06:14:00+08:00"
+    },
+    {
+      "probe": "TP-B",
+      "zone": "工装区",
+      "measured": 3.8146,
+      "reference": 2.7189,
+      "confirmed": "2026-11-29T06:10:00+08:00"
+    },
+    {
+      "probe": "TP-B",
+      "zone": "工装区",
+      "measured": 10.5624,
+      "reference": 9.5991,
+      "confirmed": "2026-11-29T06:11:00+08:00"
+    },
+    {
+      "probe": "TP-B",
+      "zone": "工装区",
+      "measured": 20.9312,
+      "reference": 20.1464,
+      "confirmed": "2026-11-29T06:12:00+08:00"
+    },
+    {
+      "probe": "TP-B",
+      "zone": "工装区",
+      "measured": 30.418,
+      "reference": 29.2916,
+      "confirmed": "2026-11-29T06:13:00+08:00"
+    },
+    {
+      "probe": "TP-B",
+      "zone": "工装区",
+      "measured": 36.3022,
+      "reference": 35.364,
+      "confirmed": "2026-11-29T06:14:00+08:00"
+    },
+    {
+      "probe": "TP-B",
+      "zone": "小件区",
+      "measured": 10.0987,
+      "reference": 8.1239,
+      "confirmed": "2026-11-29T06:10:00+08:00"
+    },
+    {
+      "probe": "TP-B",
+      "zone": "小件区",
+      "measured": 15.8466,
+      "reference": 14.4432,
+      "confirmed": "2026-11-29T06:11:00+08:00"
+    },
+    {
+      "probe": "TP-B",
+      "zone": "小件区",
+      "measured": 24.5959,
+      "reference": 25.1562,
+      "confirmed": "2026-11-29T06:12:00+08:00"
+    },
+    {
+      "probe": "TP-B",
+      "zone": "小件区",
+      "measured": 37.5488,
+      "reference": 36.6107,
+      "confirmed": "2026-11-29T06:13:00+08:00"
+    },
+    {
+      "probe": "TP-B",
+      "zone": "预浸区",
+      "measured": 35.0189,
+      "reference": 34.0189,
+      "confirmed": "2026-11-29T08:20:00+08:00"
     }
   ]
 }

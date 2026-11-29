@@ -37,7 +37,8 @@ def test_small_audit_has_no_interval(bench):
 
 
 def test_partition_is_conservative(bench):
-    sums = sum(len(value) for value in (bench.split.train, bench.split.audit, bench.split.pending, bench.split.purged))
+    sums = sum(len(value) for value in (bench.split.train, bench.split.audit,
+                                        bench.split.pending, bench.split.purged, bench.split.held))
     assert sums == len(bench.rows)
     assert bench.audit['audit'] == sum(zone['size'] for zone in bench.audit['zones'])
 
